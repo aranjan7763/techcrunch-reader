@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T03:04:44.033389+00:00",
+  "last_updated": "2026-12-07T14:49:31.859784+00:00",
   "articles": [
     {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -138,14 +138,14 @@
       ]
     },
     {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "author": "Anthony Ha",
-      "date": "2026-12-06T13:03:40-08:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
-      "category": "",
-      "content": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open witha sketchabout Nvidia CEOJensen Huang’s hearingwith the U.S. Senate.\n\nSNL has been paying closer attention to tech executives this season, featuring impressions ofDario Amodei,Elon Musk, and evensqueezing all the biggest namesinto a single sketch.\n\nThe show’s version of the Huang hearing is a little less biting — in fact, it’s kind of a mess, maybe because the real hearing was already so over-the-top. But if nothing else, it’s an excuse for SNL to welcome some popular former cast members back into the fold.\n\nFirst, we have Bowen Yang returning as Huang, who in his opening statement declares, “Throughout my entire testimony today I will be making two points very clear: One, I am the only person who can run my company. And two, I haveno idea how that company works.”\n\nYang soon cedes the spotlight toSenator Elizabeth Warren— who’s dramatically revealed to be played by Kate McKinnon.\n\n“Yeah, I’m back, kiddos,” she says. “I’ve been waiting a long time for this one. This [is] my GTA VI.”",
-      "excerpt": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open witha sketchabout Nvidia CEOJensen Huang’s hearingwith the U.S. Senate.\n\nSNL has been paying closer attention to tech executives this season, featuring impressions ofDario Amodei,Elon Musk, and evensqueezing all",
+      "title": "The New York Times is acquiring Letterboxd for $330M",
+      "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+      "author": "Aisha Malik",
+      "date": "2026-12-07T06:35:25-08:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572_7937f4.jpg?resize=1200,800",
+      "category": "Apps",
+      "content": "The New York Times Co. is buyingLetterboxdfor $330 million in an all-cash deal, the companyannouncedon Monday. Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.\n\nThe acquisition comes as The Times continues to expand its lifestyle products and services beyond news coverage.\n\nFounded in 2011, Letterboxd has more than 35 million members, The Times says. More thanhalf of its usersare under 35. The platform has grown rapidly in recent years, having reported only three million users in January 2021.\n\nFollowing the acquisition, Letterboxd will continue operating as a standalone platform from Auckland, New Zealand, under its current leadership team, including its founders. Co-founder Matthew Buchanan will report to Joy Robins, a member of The Times’ executive committee.\n\n“Letterboxd has built a vibrant community of tens of millions of highly engaged film fans,” said Meredith Kopit Levien, president and chief executive officer of The Times, in apress release. “As a stand-alone company, Letterboxd is already profitable and fast-growing. We believe we have the unique ability to accelerate its growth as a new pillar within our portfolio of leading lifestyle products. And we have a track record of acquiring beloved products like Wirecutter, The Athletic, and Wordle and helping them to thrive, while preserving their distinctive strengths.”\n\nThe Times is acquiring Letterboxd from Canadian technology holding company Tiny ⁠Ltd, which purchased the social platform in 2023. Letterboxd marks The Times’ largest acquisition since 2022, when the company paid $550 million for The Athletic, a sports news platform.\n\n“We see The Times as the ideal long-term home for Letterboxd,” said co-founder Matthew Buchanan. “They understand what our team and our members have built together, and their support means Letterboxd can keep getting better for film fans for years to come.”\n\nPreviousreports indicatedthat film studios A24 and Sony were also interested in buying the platform, and that A24 was priced out.\n\nThe deal is expected to close in the first quarter of 2027, subject to customary closing adjustments.",
+      "excerpt": "The New York Times Co. is buyingLetterboxdfor $330 million in an all-cash deal, the companyannouncedon Monday. Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.\n\nThe acquisition comes as The Times ",
       "tags": [
         "Apple",
         "Amazon",
@@ -155,14 +155,14 @@
       ]
     },
     {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "author": "Anthony Ha",
-      "date": "2026-12-05T10:51:03-08:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-      "category": "",
-      "content": "YouTubesaid Fridaythat it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform.\n\nInstead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists. The company said, “When fans pay for a music subscription on YouTube, that money should benefit the people who make the music.”\n\nThis focus on music that’s been entirely generated by AI — as opposed to songs that may have AI-generated elements — echoes a distinction made by Tidal when itbanned such trackslast month.\n\nThe announcement doesn’t say anything about cutting off ad revenue. Variety,which broke the news, noted thatYouTube’s monetization policiesdeclare that channels with ads should be “original and ‘authentic’,” but they don’t specifically prohibit AI.\n\nIn addition, YouTube said it’s introducing a tool that will allow artists to scan YouTube for songs that appear to use an AI-generated simulation of their voice and request removal. The company also said it will continue working to prioritize “high quality music made by humans” in its recommendations.",
-      "excerpt": "YouTubesaid Fridaythat it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform.\n\nInstead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists. The compa",
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "author": "Zack Whittaker",
+      "date": "2026-12-07T06:33:53-08:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912",
+      "category": "Security",
+      "content": "A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned.\n\nThe service, run by security researcher Troy Hunt,obtained a copy of the stolen datafrom a November breach. The leaked data includes customer names, email addresses, phone numbers, and the drop-off location and addresses of its customers.\n\nThe breach is particularly sensitive as it involves information about where people live or work.\n\nDoorDash saidin a statementthat hackers had “used AI tools to gain access to information about our users” during the attack. The hackers exploited a vulnerability that the company didn’t specify to steal reams of data about customers. DoorDash said it shut down the unauthorized access and patched the affected systems.\n\nThe food and grocery delivery app is the latest in a growing list of companies hit by AI-powered cyberattacks in recent months. AI-powered hacks have become increasingly commonplace this year sincethe advent and spread of open-source penetration toolsthat use AI models to look for security vulnerabilities in a target’s network. These tools oftentrade stealth for speedby overwhelming a network with floods of requests, such as rapid password guesses.\n\nThe company said it had no information about the identity or the motive of the hackers.\n\nDoorDash said it was itself using AI to find and fix vulnerabilities. “We’re expanding that work and applying lessons from this incident to help make our systems more secure,” the company said.\n\nThe delivery app said it had notified affected users about the incident. A spokesperson for DoorDash did not respond to a request for comment about how many individuals it had notified, or if it disputes Have I Been Pwned’s figure.\n\nThis is DoorDash’s second-known data breach. The company in 2019 disclosed a security incident almost a year afterhackers stole 4.9 million recordsrelating to DoorDash customers, workers, and merchants.",
+      "excerpt": "A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned.\n\nThe service, run by security researcher Troy Hunt,obtained a copy of the stolen datafrom a November breach. The leaked data includ",
       "tags": [
         "Apple",
         "Amazon",
